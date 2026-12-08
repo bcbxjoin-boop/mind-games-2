@@ -1,0 +1,61 @@
+body {
+  --bs-primary-rgb: 90, 24, 154;
+  --bs-link-color-rgb: 90, 24, 154;
+  --bs-link-hover-color-rgb: 0, 0, 0;
+  color: #141414;
+  background: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header { border-bottom-color: #5a189a !important; }
+.navbar-brand { color: #5a189a; }
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.75rem);
+  line-height: 1.08;
+  max-width: 22ch;
+}
+
+h2, h3 { color: #5a189a; }
+p { max-width: 65ch; overflow-wrap: anywhere; }
+section { margin-block: 1.6rem; }
+footer { color: #141414 !important; }
+
+.navbar-nav .nav-link {
+  padding-inline: .65rem;
+  border-radius: .35rem;
+}
+
+.navbar-nav .nav-link[aria-current="page"] {
+  color: white;
+  background: #5a189a;
+  font-weight: bold;
+}
+
+.btn-primary {
+  --bs-btn-bg: #5a189a;
+  --bs-btn-border-color: #5a189a;
+  --bs-btn-hover-bg: #3c1264;
+  --bs-btn-hover-border-color: #3c1264;
+  --bs-btn-active-bg: #3c1264;
+  --bs-btn-active-border-color: #3c1264;
+  --bs-btn-disabled-bg: #5a189a;
+  --bs-btn-disabled-border-color: #5a189a;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #5a189a;
+  --bs-btn-border-color: #5a189a;
+  --bs-btn-hover-bg: #5a189a;
+  --bs-btn-hover-border-color: #5a189a;
+  --bs-btn-active-bg: #3c1264;
+  --bs-btn-active-border-color: #3c1264;
+}
+
+.program-title { max-width: 30ch; }
+.program-description { max-width: 80ch; }
+.portrait { width: 10rem; height: 10rem; object-fit: cover; }
+.portrait[src="student.png"] { object-position: center 78%; }
+.person-email { overflow-wrap: anywhere; }
+form { max-width: 32rem; }
